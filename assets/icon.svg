@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <path d="M32 4 56 18v28L32 60 8 46V18L32 4Z" stroke="#F4F0E8" stroke-width="2.4"/>
-  <path d="M19 23h26M32 23v22" stroke="#F5A03C" stroke-width="4.2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 116 134.2" fill="none">
+  <title>Technotronika</title>
+  <path fill="#F4F0E8" d="M106.9,29.1L57,0l-7,4.1L7.1,29.1,0,33.3v65.6l7.1,4.1,42.9,25,7,4.1,49.9-29.1,7.1-4.1V33.3l-7.1-4.1ZM106.9,94.8l-49.9,29.1L7.1,94.8v-57.5L57,8.2l49.9,29.1v57.5Z"/>
+  <polygon fill="#F5A03C" points="84.2 41.5 84.2 51.5 62.9 51.5 62.9 94.8 51 94.8 51 51.5 29.8 51.5 29.8 41.5 84.2 41.5"/>
 </svg>
