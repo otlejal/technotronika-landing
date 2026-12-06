@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technotronika — скриншоты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Unbounded:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #26282b; --ink: #f4f0e8; --muted: #aaa49a; --faint: #7a756d;
+      --line: rgba(244,240,232,.115); --accent: #f5a03c;
+      --mono: "JetBrains Mono", monospace; --display: "Unbounded", sans-serif;
+      --body: "Golos Text", system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: var(--body); -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .wrap { width: min(100% - 48px, 1320px); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .top { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 72px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-size: 12px; letter-spacing: .07em; text-transform: uppercase; }
+    .brand svg { width: 24px; height: 24px; }
+    .mono { font-family: var(--mono); font-size: 8px; letter-spacing: .16em; text-transform: uppercase; color: var(--faint); }
+    .intro { padding: 52px 0 8px; }
+    .intro h1 { margin: 14px 0 12px; font-family: var(--display); font-size: clamp(30px, 4.4vw, 54px); font-weight: 400; line-height: 1.03; letter-spacing: -.045em; }
+    .intro h1 span { color: var(--accent); }
+    .intro p { max-width: 62ch; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 22px 0 34px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; transition: background .2s, color .2s, border-color .2s; }
+    .btn--primary { background: var(--accent); border-color: var(--accent); color: #1b1c1e; }
+    .btn--primary:hover { background: #ffb65e; border-color: #ffb65e; }
+    .btn--ghost:hover { border-color: rgba(244,240,232,.3); background: rgba(244,240,232,.05); }
+    .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 34px 0 14px; border-top: 1px solid var(--line); padding-top: 18px; }
+    .section-head h2 { margin: 0; font-family: var(--display); font-size: 19px; font-weight: 400; letter-spacing: -.03em; }
+    .section-head span { font-family: var(--mono); font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .shot { margin: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: #1d1f22; }
+    .shot a { display: block; background: #191b1e; }
+    .shot img { width: 100%; aspect-ratio: 1440 / 1000; object-fit: cover; object-position: top; }
+    .shot__meta { display: flex; justify-content: space-between; gap: 14px; padding: 12px 14px; border-top: 1px solid var(--line); }
+    .shot__meta b { font-size: 12px; font-weight: 500; }
+    .shot__meta span { font-family: var(--mono); font-size: 8px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
+    .phones { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; max-width: 720px; }
+    .phone { margin: 0; border: 1px solid var(--line); border-radius: 22px; padding: 10px; background: #1d1f22; }
+    .phone img { border-radius: 14px; }
+    .phone figcaption { display: flex; justify-content: space-between; gap: 10px; padding: 10px 4px 2px; font-family: var(--mono); font-size: 8px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+    .more { margin: 14px 0 0; font-size: 8px; color: var(--faint); }
+    .more a { color: var(--accent); border-bottom: 1px solid rgba(245,160,60,.4); }
+    .palette { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 42px; }
+    .palette li { display: flex; align-items: center; gap: 8px; list-style: none; padding: 5px 10px 5px 5px; border: 1px solid var(--line); border-radius: 999px; font-family: var(--mono); font-size: 8px; letter-spacing: .06em; color: var(--muted); }
+    .palette i { width: 18px; height: 18px; border-radius: 50%; border: 1px solid rgba(255,255,255,.14); }
+    footer { margin-top: 46px; border-top: 1px solid var(--line); padding: 20px 0 30px; display: flex; gap: 20px; flex-wrap: wrap; justify-content: space-between; }
+    footer .mono { color: var(--faint); }
+    footer a { color: var(--accent); }
+    @media (max-width: 860px) {
+      .row, .phones { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: calc(100% - 28px); }
+      .row, .phones { grid-template-columns: 1fr; }
+      .top { height: 60px; }
+      .brand span { display: none; }
+      .intro { padding-top: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="../index.html">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 2 28 9v14L16 30 4 23V9L16 2Z" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M9.5 11.5h13M16 11.5v11" stroke="var(--accent)" stroke-width="2.1"/>
+        </svg>
+        <span>Technotronika</span>
+      </a>
+      <span class="mono">Screenshots / 1440 &amp; 390</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <p class="mono">Future. Made There.</p>
+      <h1>Graphite <span>Amber</span></h1>
+      <p>Скриншоты итоговой версии лендинга: десктоп 1440, мобильная версия 390 и открытое меню. Нажмите на изображение, чтобы открыть его в полном размере.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="../index.html">Открыть лендинг <span aria-hidden="true">↗</span></a>
+        <a class="btn btn--ghost" href="mobile-full.png" target="_blank" rel="noopener">Мобильная версия целиком</a>
+      </div>
+      <ul class="palette" aria-label="Палитра">
+        <li><i style="background:#26282b"></i>#26282B</li>
+        <li><i style="background:#f4f0e8"></i>#F4F0E8</li>
+        <li><i style="background:#f5a03c"></i>#F5A03C</li>
+      </ul>
+    </section>
+
+    <div class="section-head">
+      <h2>Десктоп</h2>
+      <span>1440 × 1000</span>
+    </div>
+    <div class="row">
+      <figure class="shot">
+        <a href="desktop-hero.png" target="_blank" rel="noopener"><img src="desktop-hero.png" alt="Первый экран лендинга, десктоп"></a>
+        <figcaption class="shot__meta"><b>Первый экран</b><span>Desktop / 1440</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="desktop-full.png" target="_blank" rel="noopener"><img src="desktop-full.png" alt="Вся страница лендинга, десктоп"></a>
+        <figcaption class="shot__meta"><b>Страница</b><span>open full ↗</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="section-head">
+      <h2>Мобильная версия</h2>
+      <span>390 × 844</span>
+    </div>
+    <div class="phones">
+      <figure class="phone">
+        <a href="mobile-full.png" target="_blank" rel="noopener"><img src="mobile-hero.png" alt="Первый экран лендинга, мобильная версия"></a>
+        <figcaption><span>Первый экран</span><span>hero</span></figcaption>
+      </figure>
+      <figure class="phone">
+        <a href="mobile-menu.png" target="_blank" rel="noopener"><img src="mobile-menu.png" alt="Открытое мобильное меню"></a>
+        <figcaption><span>Меню</span><span>menu</span></figcaption>
+      </figure>
+    </div>
+    <p class="more mono">Полная мобильная страница: <a href="mobile-full.png" target="_blank" rel="noopener">открыть PNG ↗</a></p>
+
+    <footer>
+      <span class="mono">© 2026 Technotronika</span>
+      <span class="mono">Graphite Amber / screenshots</span>
+      <a class="mono" href="../index.html">← на лендинг</a>
+    </footer>
+  </main>
+</body>
+</html>
