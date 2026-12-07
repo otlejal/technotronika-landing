@@ -23,13 +23,12 @@
       </a>
 
       <nav class="nav" aria-label="Основная навигация">
-        <a href="#services">Услуги</a>
         <a href="#projects">Работы</a>
+        <a href="#services">Услуги</a>
         <a href="#people">Люди</a>
       </nav>
 
       <div class="hdr__actions">
-        <span class="hdr__status"><i></i>Открыты к сотрудничеству</span>
         <a class="btn btn--accent" href="mailto:hello@technotronika.com">Написать</a>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mnav" aria-label="Открыть меню">
           <span></span><span></span>
@@ -40,12 +39,16 @@
 
   <div class="mnav" id="mnav" data-mobile-nav aria-hidden="true">
     <div class="mnav__head wrap">
-      <span class="mono">MENU / TECHNOTRONIKA</span>
-      <button class="mnav__close" type="button" data-nav-close aria-label="Закрыть меню">Закрыть ✕</button>
+      <a class="brand mnav__brand" href="#top" aria-label="Technotronika — на главную">
+        <img class="brand__logo" src="assets/лого технотроника-01.svg" alt="">
+      </a>
+      <button class="nav-toggle mnav__close" type="button" data-nav-close aria-label="Закрыть меню">
+        <span></span><span></span>
+      </button>
     </div>
     <nav class="mnav__nav wrap" aria-label="Мобильная навигация">
-      <a href="#services"><span class="mono">01</span>Услуги</a>
-      <a href="#projects"><span class="mono">02</span>Работы</a>
+      <a href="#projects"><span class="mono">01</span>Работы</a>
+      <a href="#services"><span class="mono">02</span>Услуги</a>
       <a href="#people"><span class="mono">03</span>Люди</a>
     </nav>
     <div class="mnav__foot wrap">
@@ -77,8 +80,8 @@
 
       <div class="wrap hero__in">
         <div class="hero__meta mono">
-          <span>TECHNOTRONIKA / TECHNOLOGY GROUP</span>
-          <span class="hero__meta-mid">SOFTWARE · HARDWARE · EDUCATION</span>
+          <span>TECHNOLOGY GROUP</span>
+          <span class="hero__meta-mid">SOFTWARE · HARDWARE · ENGINEERING</span>
           <span data-clock>00:00:00 UTC</span>
         </div>
 
@@ -96,93 +99,6 @@
             </div>
           </div>
         </div>
-
-        <div class="hero__foot">
-          <a class="hero__scroll mono" href="#services">SCROLL <span>↓</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="sec" id="services">
-      <div class="wrap">
-        <div class="sec__bar">
-          <p class="label mono" data-reveal><span>01</span> Наши услуги</p>
-        </div>
-
-        <ol class="srows">
-          <li class="srow" data-reveal>
-            <span class="srow__idx mono">01</span>
-            <div class="srow__main">
-              <h3>Отраслевые CRM</h3>
-              <p>Расписание, пациенты и студенты, оплаты, документы и аналитика. Отраслевая логика вместо универсальной коробки.</p>
-            </div>
-            <div class="srow__side">
-              <div class="chips"><span class="chip">Software</span><span class="chip">Product</span></div>
-              <span class="srow__meta mono">Denta · Campus</span>
-            </div>
-          </li>
-
-          <li class="srow" data-reveal>
-            <span class="srow__idx mono">02</span>
-            <div class="srow__main">
-              <h3>Документооборот</h3>
-              <p>Сервис шаблонов для договоров, приказов и справок: автоподстановка данных, версии, согласование, экспорт.</p>
-            </div>
-            <div class="srow__side">
-              <div class="chips"><span class="chip">SaaS</span><span class="chip">Automation</span></div>
-              <span class="srow__meta mono">DocFlow</span>
-            </div>
-          </li>
-
-          <li class="srow" data-reveal>
-            <span class="srow__idx mono">03</span>
-            <div class="srow__main">
-              <h3>Аппаратная разработка</h3>
-              <p>Электроника и прототипирование: от принципиальной схемы до платы, корпуса и прошивки.</p>
-            </div>
-            <div class="srow__side">
-              <div class="chips"><span class="chip">Hardware</span><span class="chip">R&amp;D</span></div>
-              <span class="srow__meta mono">In-house</span>
-            </div>
-          </li>
-
-          <li class="srow" data-reveal>
-            <span class="srow__idx mono">04</span>
-            <div class="srow__main">
-              <h3>Автономные платформы</h3>
-              <p>Разработка с нуля: механика, электроника и софт управления. Инженерная база для будущих продуктов группы.</p>
-            </div>
-            <div class="srow__side">
-              <div class="chips"><span class="chip">R&amp;D</span><span class="chip">Mobility</span></div>
-              <span class="srow__meta mono">Vector</span>
-            </div>
-          </li>
-
-          <li class="srow" data-reveal>
-            <span class="srow__idx mono">05</span>
-            <div class="srow__main">
-              <h3>Образование</h3>
-              <p>Собственные школы и программы: готовим инженеров под задачи, которые сами же и создаём.</p>
-            </div>
-            <div class="srow__side">
-              <div class="chips"><span class="chip">Education</span><span class="chip chip--ghost">Soon</span></div>
-              <span class="srow__meta mono">Academy</span>
-            </div>
-          </li>
-
-          <li class="srow" data-reveal>
-            <span class="srow__idx mono">06</span>
-            <div class="srow__main">
-              <h3>Микроэлектроника</h3>
-              <p>Собственные модули и компоненты — следующий горизонт группы. Лаборатория в процессе сборки.</p>
-            </div>
-            <div class="srow__side">
-              <div class="chips"><span class="chip">Silicon</span><span class="chip chip--ghost">R&amp;D</span></div>
-              <span class="srow__meta mono">Lab 02</span>
-            </div>
-          </li>
-        </ol>
       </div>
     </section>
 
@@ -190,7 +106,7 @@
     <section class="sec sec--projects" id="projects">
       <div class="wrap">
         <div class="sec__bar">
-          <p class="label mono" data-reveal><span>02</span> Наши работы</p>
+          <p class="label mono" data-reveal><span>01</span> Наши работы</p>
         </div>
 
         <div class="pgrid">
@@ -423,6 +339,89 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="sec" id="services">
+      <div class="wrap">
+        <div class="sec__bar">
+          <p class="label mono" data-reveal><span>02</span> Наши услуги</p>
+        </div>
+
+        <ol class="srows">
+          <li class="srow" data-reveal>
+            <span class="srow__idx mono">01</span>
+            <div class="srow__main">
+              <h3>Отраслевые CRM</h3>
+              <p>Расписание, пациенты и студенты, оплаты, документы и аналитика. Отраслевая логика вместо универсальной коробки.</p>
+            </div>
+            <div class="srow__side">
+              <div class="chips"><span class="chip">Software</span><span class="chip">Product</span></div>
+              <span class="srow__meta mono">Denta · Campus</span>
+            </div>
+          </li>
+
+          <li class="srow" data-reveal>
+            <span class="srow__idx mono">02</span>
+            <div class="srow__main">
+              <h3>Документооборот</h3>
+              <p>Сервис шаблонов для договоров, приказов и справок: автоподстановка данных, версии, согласование, экспорт.</p>
+            </div>
+            <div class="srow__side">
+              <div class="chips"><span class="chip">SaaS</span><span class="chip">Automation</span></div>
+              <span class="srow__meta mono">DocFlow</span>
+            </div>
+          </li>
+
+          <li class="srow" data-reveal>
+            <span class="srow__idx mono">03</span>
+            <div class="srow__main">
+              <h3>Аппаратная разработка</h3>
+              <p>Электроника и прототипирование: от принципиальной схемы до платы, корпуса и прошивки.</p>
+            </div>
+            <div class="srow__side">
+              <div class="chips"><span class="chip">Hardware</span><span class="chip">R&amp;D</span></div>
+              <span class="srow__meta mono">In-house</span>
+            </div>
+          </li>
+
+          <li class="srow" data-reveal>
+            <span class="srow__idx mono">04</span>
+            <div class="srow__main">
+              <h3>Автономные платформы</h3>
+              <p>Разработка с нуля: механика, электроника и софт управления. Инженерная база для будущих продуктов группы.</p>
+            </div>
+            <div class="srow__side">
+              <div class="chips"><span class="chip">R&amp;D</span><span class="chip">Mobility</span></div>
+              <span class="srow__meta mono">Vector</span>
+            </div>
+          </li>
+
+          <li class="srow" data-reveal>
+            <span class="srow__idx mono">05</span>
+            <div class="srow__main">
+              <h3>Образование</h3>
+              <p>Собственные школы и программы: готовим инженеров под задачи, которые сами же и создаём.</p>
+            </div>
+            <div class="srow__side">
+              <div class="chips"><span class="chip">Education</span><span class="chip chip--ghost">Soon</span></div>
+              <span class="srow__meta mono">Academy</span>
+            </div>
+          </li>
+
+          <li class="srow" data-reveal>
+            <span class="srow__idx mono">06</span>
+            <div class="srow__main">
+              <h3>Микроэлектроника</h3>
+              <p>Собственные модули и компоненты — следующий горизонт группы. Лаборатория в процессе сборки.</p>
+            </div>
+            <div class="srow__side">
+              <div class="chips"><span class="chip">Silicon</span><span class="chip chip--ghost">R&amp;D</span></div>
+              <span class="srow__meta mono">Lab 02</span>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 

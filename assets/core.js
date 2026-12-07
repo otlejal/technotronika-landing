@@ -54,7 +54,14 @@
     mnav.classList.toggle('is-open', open);
     mnav.setAttribute('aria-hidden', String(!open));
     navToggle.setAttribute('aria-expanded', String(open));
+    var root = doc.documentElement;
+    var sbw = open ? window.innerWidth - root.clientWidth : 0;
     body.classList.toggle('is-locked', open);
+    if (open) {
+      root.style.setProperty('--sbw', (sbw > 0 ? sbw : 0) + 'px');
+    } else {
+      root.style.removeProperty('--sbw');
+    }
     if (open) {
       var first = mnav.querySelector('a, button');
       if (first) first.focus({ preventScroll: true });
